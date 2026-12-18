@@ -8,7 +8,7 @@ I'm **Roja**, a computer science student who builds practical tools with Python 
 
 ## About Me
 
-- Name: **Roja**
+- Name: **Roja Kadikonda**
 - Studying: **Computer Science (2nd year)**
 - Location: **Hyderabad, India** 📍
 - Currently learning: **Data structures and algorithms**
@@ -19,6 +19,14 @@ I mostly work with **Python and SQL**, building small web apps and experimenting
 ---
 
 ## Skills & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 - **Languages:** Python, SQL, JavaScript
 - **Backend:** FastAPI, SQLAlchemy
